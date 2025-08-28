@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>G5 FITNESS</title>
+  <link rel="stylesheet" href="mainpage.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="mainpage.html"><img src="image/logo.jpg" alt="Logo"></a>
+      <a href="about.html">ABOUT US</a>
+      <a href="WhyUs.html">WHY US</a>
+      <a href="p3Devices.html">DEVICES</a>
+      <a href="compare.html">COMPARE</a>
+      <a href="whatfitness.html">WHAT FITNESS</a>
+       <div class="dropdown">
+      <class="dropbtn"><strong>SERVICES ▾</strong>
+      <div class="dropdown-content">
+        <a href="bmi.html">BMI Calculator</a>
+        <a href="fng.html">Food Nutrition Guide</a>
+      </div>
+    </div>
+      <a href="membership.html">MEMBERSHIP</a>
+      <a href="Contact.html">CONTACT US</a>
+      <a href="profile.html">PROFILE</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="overlay-text">Welcome to G5 FITNESS</h1>
+    <p class="overlay-subtext">Your fitness journey starts here. Stay strong, stay motivated!</p>
+
+    <div class="intro-video">
+      <video autoplay muted loop controls>
+        <source src="image/mainpage.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </main>
+
+  <div class="intro-text">
+    <p>
+      At G5 Fitness, we provide state-of-the-art equipment, personalized training, 
+      and a supportive community. Whether you're starting your fitness journey or 
+      looking to reach new heights, we have the tools and expertise to help you succeed.
+    </p>
+    <p>
+      Explore our services, discover our fitness devices, and find inspiration 
+      to stay active every day. Join us and transform your lifestyle today!
+    </p>
+  </div>
+
+  <!-- Feature / Summary Section -->
+  <section class="summary-section">
+    <h2>Explore G5 Fitness</h2>
+    <div class="summary-container">
+      <div class="summary-card">
+        <h3>About Us</h3>
+        <p>Learn more about our mission, vision, and the story behind G5 Fitness.</p>
+        <a href="about.html" class="summary-btn">Learn More</a>
+      </div>
+      <div class="summary-card">
+        <h3>Devices</h3>
+        <p>Discover our fitness devices designed to keep you active and healthy.</p>
+        <a href="p3Devices.html" class="summary-btn">View Devices</a>
+      </div>
+      <div class="summary-card">
+        <h3>Compare</h3>
+        <p>Compare our products and choose the perfect device for your lifestyle.</p>
+        <a href="compare.html" class="summary-btn">Compare Now</a>
+      </div>
+      <div class="summary-card">
+        <h3>Services</h3>
+        <p>Explore the services we offer to help you stay fit and motivated.</p>
+        <a href="service.html" class="summary-btn">See Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section class="video-section">
+    <div class="video-container">
+      <video src="video/fitness.mp4" autoplay muted loop></video>
+      <div class="video-overlay">
+        <h2>Get Active, Stay Healthy</h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <div class="cta-container">
+    <a href="membership.html" class="btn">Join Now</a>
+  </div>
+
+   <!-- Cookie Consent -->
+  <div id="cookie-consent">
+    <h2>We Value Your Privacy</h2>
+    <p>
+      This website uses cookies to enhance your browsing experience.  
+      Please accept cookies to continue using the site.
+    </p>
+    <button class="cookie-btn accept-btn" id="accept-cookies">Accept</button>
+    <button class="cookie-btn decline-btn" id="decline-cookies">Decline</button>
+  </div>
+
+  <script>
+  const consentBox = document.getElementById("cookie-consent");
+    const acceptBtn = document.getElementById("accept-cookies");
+    const declineBtn = document.getElementById("decline-cookies");
+
+    // Check if cookies already accepted
+    if (localStorage.getItem("cookiesAccepted") === "true") {
+      consentBox.style.display = "none";
+    }
+
+    acceptBtn.addEventListener("click", () => {
+      localStorage.setItem("cookiesAccepted", "true");
+      consentBox.style.display = "none";
+    });
+
+    declineBtn.addEventListener("click", () => {
+      alert("You must accept cookies to continue using this site.");
+      // Prevent page usage if declined
+      window.location.href = "mainpage.html";// or redirect to another page
+    });
+  </script>
+
+</body>
+</html>
